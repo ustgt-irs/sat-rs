@@ -123,7 +123,7 @@ use the `NEEDS RECOVERY` health state to let the system perform reboots. In some
 handler might have control over its own power switch. An integrated helper component of the
 device handler might do the recovery action if it detects the recovery health state.
 
-An important aspect here is that it might be useful to make this recovery transparent to the rest
+An important aspect here is that it might be useful to hide this recovery from the rest
 of the system. The usual [mode](./modes.md) mechanism which we might also use to control the
 power switch of a device might make this more complicated. For example, a higher-level assembly
 object might react to the device going off by selecting another redundant device. Therefore,
